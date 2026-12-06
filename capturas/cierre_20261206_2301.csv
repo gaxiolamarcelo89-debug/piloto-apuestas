@@ -1,0 +1,2 @@
+id,liga,sport,inicio_utc,local,visitante,capturado_utc,casas,margen_promedio,prom_H,prom_D,prom_A,justo_H,justo_D,justo_A,objetivo_H,objetivo_D,objetivo_A,pinnacle,tipo
+347e24149335b30b21e64e3e81d3a23e,MLS,soccer_usa_mls,2026-12-06T23:30:00+00:00,Vancouver Whitecaps FC,San Jose Earthquakes,2026-12-06T23:01:43.543067+00:00,20,0.07455282753116443,1.349,5.117000000000001,7.255,1.3957924359794116,5.862487196291771,8.850729838171377,1.423708284699,5.979736940217607,9.027744434934805,"1.37, 5.61, 7.97",cierre
